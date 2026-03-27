@@ -1,0 +1,8 @@
+{
+  "name": "biba-api",
+  "version": "1.0.0",
+  "description": "Biba size generator API",
+  "scripts": {
+    "vercel-build": "echo hello"
+  }
+}
